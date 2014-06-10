@@ -5,7 +5,7 @@ Bei diesem Projekt handelt es sich um ein Schulprojekt, dass im Rahmen des "Mikr
 Engelbert-Kämpfer-Gymnasium in Lemgo entstand. Auf den folgenden Seiten dokumentiere ich meine Arbeit daran.
 
 ## 1. Projektidee
-Ziel meines Projektes war es eine leistungsfähige sowie effiziente wasserdichte LED-Lampe zu entwerfen und zu bauen, um sie bei Nachttauchgängen einzusetzen. Des Weiteren soll sie ein OLED Display enthalten, um die verbleibende Akkuladung sowie Helligkeit und Temperatur anzuzeigen. Als Spielerei sollte ein Bluetooth Modul integriert werden. Die Steuerung der Lampe sollte über zwei Reedkontakte erfolgen; einer für heller bzw. an, einer für dunkler bzw. aus.
+Ziel meines Projektes war es, eine leistungsfähige sowie effiziente wasserdichte LED-Lampe zu entwerfen und zu bauen, um sie bei Nachttauchgängen einzusetzen. Des Weiteren soll sie ein OLED Display enthalten, um die verbleibende Akkuladung sowie Helligkeit und Temperatur anzuzeigen. Als Spielerei sollte ein Bluetooth Modul integriert werden. Die Steuerung der Lampe sollte über zwei Reedkontakte erfolgen; einer für heller bzw. an, einer für dunkler bzw. aus.
 <br><br>
 ## 2. Hardware-Umsetzung
 ### 2.1 Leuchtmittel
@@ -38,4 +38,9 @@ Um aktuelle Temperatur, Batteriespannung, Helligkeit, u.s.w. dem Nutzer darzuste
 Eine Schwierigkeit war, dass das OLED 3,3V Spannung benötigt, die Logikspannung der AVR Schaltung aber bei 5V liegt. Darum wurde ein 3,3V Spannungsregler und ein Levelshifter (4050D) verwendet.
 Das Display wird im SPI Modus angesteuert, dazu müssen auf der Rückseite alle drei 0 Ohm Widerstände in die Position „0“ gelötet werden oder mit Lötzinn eine Brücke hergestellt werden. <br>
 ![OLED in Aktion](https://raw.githubusercontent.com/Fluepke/Tauchlampe/master/Bilder/OLED_in_Aktion.jpg)<br>
-Weitere Bilder: [OLED Rückseite](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/OLED_rueckseite.jpg), [3,3V Spannungsversorgung](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/3V3.png)
+Weitere Bilder: [OLED Rückseite](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/OLED_rueckseite.jpg), [3,3V Spannungsversorgung](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/3V3.png), [OLED Ansteuerung](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/OLED_ansteuerung.png)
+
+### 2.5 Bluetooth
+Als Spielerei verbaute ich ein [HC-06 Bluetooth Modul](http://m2.img.dxcdn.com/CDDriver/sku.121326.pdf), das dank Breakout Board 5V kompatibel ist und mit Rx sowie Tx gekreuzt direkt an den AVR angeschlossen werden kann. Über [AT Commands](http://wiki.pinguino.cc/index.php/SPP_Bluetooth_Modules#HC-06.2FLinvor_v1.4.2Fv1.5_firmware_versions) setzte ich vom Mikrocontroller aus (über BT funktionierte dies nicht) den Namen des Bluetooth Gerätes auf "Tauchlampe" und die Baudrate auf 9600.
+Der HC-06 kann entweder nur als Slave oder als Host agieren, in meinem Fall als Slave. D.h. er selbst kann sich nicht mit anderen Geräten koppeln, stattdessen muss dies ein anderes Gerät (bspw. ein Smartphone oder Computer) durchführen. Dazu muss ein Pin eingegeben werden. Der Standardpin ist 1234.
+Einmal gekoppelt stellt dieses Modul eine Art "Brücke" des seriellen Ports über Bluetooth dar. Von einem Computer aus kann nun wie auf eine normale serielle Schnittstelle darauf zugegriffen werden. Unter Linux ist etwas komplizierter, dort muss [rfcomm](http://linuxcommand.org/man_pages/rfcomm1.html) (siehe auch [hier](http://embeddedprogrammer.blogspot.de/2012/06/ubuntu-hacking-hc-06-bluetooth-module.html))
