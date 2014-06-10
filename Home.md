@@ -36,5 +36,6 @@ Die Tauchlampe kann nun also durch die Reedkontakte eingeschaltet werden, wobei 
 ### 2.4 OLED Display
 Um aktuelle Temperatur, Batteriespannung, Helligkeit, u.s.w. dem Nutzer darzustellen, wurde ein OLED verbaut, dass sich gerade in dunkleren Umgebungen gut ablesen lässt. Bei dem verbauten [Modul](http://www.ebay.de/itm/New-3-3V-0-96-128x64-OLED-Display-Module-SSD1306-Arudino-AVR-Blue-6800-iic-/261068643292) handelt es sich um ein Display mit einem SSD1306 Controller, der sich über die Bibliothek „U8Glib“ ansteuern lässt. Mehr dazu unter Software Umsetzung.
 Eine Schwierigkeit war, dass das OLED 3,3V Spannung benötigt, die Logikspannung der AVR Schaltung aber bei 5V liegt. Darum wurde ein 3,3V Spannungsregler und ein Levelshifter (4050D) verwendet.
-Das Display wird im SPI Modus angesteuert, dazu müssen auf der Rückseite alle drei 0 Ohm Widerstände in die Position „0“ gelötet werden oder mit Lötzinn eine Brücke hergestellt werden.
-![OLED Rückseite](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/OLED_rueckseite.jpg)
+Das Display wird im SPI Modus angesteuert, dazu müssen auf der Rückseite alle drei 0 Ohm Widerstände in die Position „0“ gelötet werden oder mit Lötzinn eine Brücke hergestellt werden. <br>
+![OLED in Aktion](https://raw.githubusercontent.com/Fluepke/Tauchlampe/master/Bilder/OLED_in_Aktion.jpg)<br>
+Weitere Bilder: [OLED Rückseite](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/OLED_rueckseite.jpg), [3,3V Spannungsversorgung](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/3V3.png)
