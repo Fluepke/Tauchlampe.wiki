@@ -56,3 +56,9 @@ Außerdem habe ich eine Status LED verbaut.
 
 ### 2.8 Vom Schaltplan zur Platine
 Nachdem die oben beschriebenen Schaltungselemente auf dem Steckbrett mit einem Arduino getestet wurden, entstand der gezeigte Schaltplan in EAGLE CAD. Aus diesem entwickelte ich dann eine zweiseitige Platine, die mir gefräst und durchkontaktiert wurde.
+![Platine von unten](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/PCB_bot.jpg)
+Danach habe ich die Platine bestückt und verlötet, was bei der verwendeten Baugröße 0603 nicht unbedingt einfach war.
+Bilder: [Vorderseite der Platine](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/PCB_top.jpg), [CAD Ansicht](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/PCB.png)
+
+### 2.9 Gehäuse
+Das Gehäuse hat neben der Aufgabe, die Elektronik vor dem Wasser zu schützen, die Aufgabe, die Abwärme von LED und Treiber abzuführen.
