@@ -61,4 +61,11 @@ Danach habe ich die Platine bestückt und verlötet, was bei der verwendeten Bau
 Bilder: [Vorderseite der Platine](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/PCB_top.jpg), [CAD Ansicht](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/PCB.png)
 
 ### 2.9 Gehäuse
-Das Gehäuse hat neben der Aufgabe, die Elektronik vor dem Wasser zu schützen, die Aufgabe, die Abwärme von LED und Treiber abzuführen.
+Das Gehäuse der Tauchlampe ist als Tanklampe erstellt worden, dies bedeutet, dass Akkutank und Lampenkopf einzelne Bauelemente sind, die über Kabel wasserdicht verbunden sind.
+Der Lampenkopf hat neben der Aufgabe, die Elektronik vor dem Wasser zu schützen, die Funktion, Wärme von LED und Treiber abzuführen.
+Aus diesem Grund wurden in den Lampenkopf auf der Drehbank Kühlrippen gestochen.
+Der Lampenkopf ist so ausgelegt, dass man von der einen Seite die LED erreichen kann; von der anderen Seite Treiber und Elektronik.
+Auf der LED Seite wird die Dichtigkeit durch Verpressung zweier O-Ringe auf die Glasscheibe erreicht. Zudem ist das Glas von einem gepresstem O-Ring umrundet, um ein Aufeinanderliegen von Glas und Aluminium zu vermeiden.
+Auf der Rückseite wird in eine Aussparung der LED Treiber mit einem Wärmeleitpad geklebt. Da die Einstiche für die Kühlrippen versehentlich zu tief geraten sind (Fehlplanung meinerseits), wurden zwei der drei Gewinde, die der Fixierung der LED dienen, durchgebohrt und die Kabel der LED so zum Treiber geführt.
+Über den Treiber wird dann meine Platine eingeklebt. Um die Platine an den Treiber anschließen zu können, wurde eine Aussparung in die Platine gefräst.
+Die Dichtigkeit auf der Rückseite soll durch das Verpressen von O-Ringen mittels einer gefrästen Platte erfolgen, die ein Verrutschen des O-Ringes verhindern soll. Um ein Betrachten des OLEDs zu ermöglichen, soll in ein Gewinde der rückseitigen Platte ein [Ölschauglas](http://www.ganter-griff.de/?cmd=normblatt&guid=c3fac346-3129-4ffa-9c84-c68c1f852646&LCID=1031&pageID=14) geschraubt werden. Das Kabel für die Stromversorgung soll über eine Kabelverschraubung wasserdicht herausgeführt werden.
