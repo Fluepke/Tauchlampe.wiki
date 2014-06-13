@@ -7,7 +7,7 @@ Engelbert-Kämpfer-Gymnasium in Lemgo entstand. Auf den folgenden Seiten dokumen
 ## 1. Projektidee
 Ziel meines Projektes war es, eine leistungsfähige sowie effiziente wasserdichte LED-Lampe zu entwerfen und zu bauen, um sie bei Nachttauchgängen einzusetzen. Des Weiteren soll sie ein OLED Display enthalten, um die verbleibende Akkuladung sowie Helligkeit und Temperatur anzuzeigen. Als Spielerei sollte ein Bluetooth Modul integriert werden. Die Steuerung der Lampe sollte über zwei Reedkontakte erfolgen; einer für heller bzw. an, einer für dunkler bzw. aus.
 <br><br>
-## 2. Hardware-Umsetzung
+## 2. Hardware Umsetzung
 ### 2.1 Leuchtmittel
 Als Leuchtmittel setze ich [dieses](http://www.led-tech.de/de/High-Power-LEDs-Cree/CREE-Module/7-x-CREE-XM-L-U2-auf-Kupfer-Rundplatine-LT-1847_120_117.html?cross=1847) LED Modul der Firma der LED-Tech ein. Auf ihr befinden sich 7 CREE XM-L U2 LEDs. Die Wahl fiel auf dieses Modul, da es sich um moderne Emitter handelt, die bei hohem Lichtstrom eine gute Effizienz erreichen. Zudem kann die Abwärme über die Kupferplatine besser als bei Platinen aus anderen Materialien an das Lampengehäuse abgeführt werden.
 Gebündelt wird das Licht mit [dieser](http://www.led-tech.de/de/High-Power-Zubehoer/Polymer-Optiken/CREE-7-Fach-Linse-12°-LT-1730_106_108.html) Optik, der mit dem schmalsten für diese Platine verfügbaren Abstrahlwinkel (12° Vollwinkel).
@@ -70,7 +70,7 @@ Auf der Rückseite wird in eine Aussparung der LED Treiber mit einem Wärmeleitp
 Über den Treiber wird dann meine Platine eingeklebt. Um die Platine an den Treiber anschließen zu können, wurde eine Aussparung in die Platine gefräst.
 Die Dichtigkeit auf der Rückseite soll durch das Verpressen von O-Ringen mittels einer gefrästen Platte erfolgen, die ein Verrutschen des O-Ringes verhindern soll. Um ein Betrachten des OLEDs zu ermöglichen, soll in ein Gewinde der rückseitigen Platte ein [Ölschauglas](http://www.ganter-griff.de/?cmd=normblatt&guid=c3fac346-3129-4ffa-9c84-c68c1f852646&LCID=1031&pageID=14) geschraubt werden. Das Kabel für die Stromversorgung soll über eine Kabelverschraubung wasserdicht herausgeführt werden.
 
-## 3. Hardware Umsetzung
+## 3. Software Umsetzung
 ### 3.1 Hinweise
 Da meine Hauptplatine aufgrund des 5V Schaltreglers nicht funktioniert, wird ein [Arduino](http://arduino.cc/), an den die gesamte Hardware angeschlossen wurde, zur Steuerung eingesetzt.
 Die Software ist in der Arduino IDE geschrieben, um auf einfache Weise eine Beta-Software umzusetzen. In Zukunft stelle ich mir eine Umsetzung in C und oder Assembler vor.
