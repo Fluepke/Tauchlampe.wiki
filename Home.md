@@ -81,4 +81,8 @@ Der gesamte Code ist (in der aktuellsten Version) in [meinem Repository](https:/
 Auf dem OLED Display wird in der momentanen Version der Akkuladezustand sowie die Lampenhelligkeit (in Form eines Balkens und in Prozent) dargestellt. In Zukunft soll zudem noch die Temperatur der LED und der Bluetooth Verbindungsstatus angezeigt werden. Außerdem soll zukünftig von der Akkuspannung der Mittelwert gebildet werden, um das Flackern der Zahlenwarte auf dem Display, dass durch die Störung des LED Treibers entsteht, auszugleichen.
 Wird einer der Reedkontakte betätigt, erscheint im Display ein Signal (+ bzw. -) und die Lampe wird dementsprechend gedimmt.
 Per Bluetooth und per serieller Schnittstelle kann auf die Lampe zugegriffen werden. Dazu habe ich eine kleine Android App entwickelt, von der momentan der Quelltext aufgrund eines Festplattencrashes fehlt.
-Über 
+Mit der ist es möglich, die Helligkeit zu regulieren sowie die Lampe auszuschalten.
+Bilder: [Screenshot](https://github.com/Fluepke/Tauchlampe/raw/master/Bilder/screenshot.png)
+
+## 4. Ausblick
+Auch wenn die Platine in der aktuellen Version, wegen des Schaltreglers nicht lauffähig ist, werde ich an dem Projekt weiterarbeiten und eine neue Platine erstellen. Wenn die Platine soweit lauffähig ist, werden die Arbeiten an dem Gehäuse (insbesondere dem Akkutank) fortschreiten.
